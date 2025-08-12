@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\WilsonJavierEstradaZ\\Documents\\cw\\cargarfilesapiApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}|cargarfilesapi\\cargarfilesapi.csproj|c:\\users\\wilsonjavierestradaz\\documents\\cw\\cargarfilesapiapp\\cargarfilesapi\\controllers\\producscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}|cargarfilesapi\\cargarfilesapi.csproj|solutionrelative:cargarfilesapi\\controllers\\producscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}|cargarfilesapi\\cargarfilesapi.csproj|c:\\users\\wilsonjavierestradaz\\documents\\cw\\cargarfilesapiapp\\cargarfilesapi\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}|cargarfilesapi\\cargarfilesapi.csproj|solutionrelative:cargarfilesapi\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}|cargarfilesapi\\cargarfilesapi.csproj|c:\\users\\wilsonjavierestradaz\\documents\\cw\\cargarfilesapiapp\\cargarfilesapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}|cargarfilesapi\\cargarfilesapi.csproj|solutionrelative:cargarfilesapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}|cargarfilesapi\\cargarfilesapi.csproj|c:\\users\\wilsonjavierestradaz\\documents\\cw\\cargarfilesapiapp\\cargarfilesapi\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}|cargarfilesapi\\cargarfilesapi.csproj|solutionrelative:cargarfilesapi\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}|cargarfilesapi\\cargarfilesapi.csproj|c:\\users\\wilsonjavierestradaz\\documents\\cw\\cargarfilesapiapp\\cargarfilesapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}|cargarfilesapi\\cargarfilesapi.csproj|solutionrelative:cargarfilesapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}|cargarfilesapi\\cargarfilesapi.csproj|c:\\users\\wilsonjavierestradaz\\documents\\cw\\cargarfilesapiapp\\cargarfilesapi\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}|cargarfilesapi\\cargarfilesapi.csproj|solutionrelative:cargarfilesapi\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\WilsonJavierEstradaZ\\Documents\\cw\\cargarfilesapiApp\\cargarfilesapi\\appsettings.json",
+              "RelativeDocumentMoniker": "cargarfilesapi\\appsettings.json",
+              "ToolTip": "C:\\Users\\WilsonJavierEstradaZ\\Documents\\cw\\cargarfilesapiApp\\cargarfilesapi\\appsettings.json",
+              "RelativeToolTip": "cargarfilesapi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2023-08-11T00:30:55.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ImagesController.cs",
+              "DocumentMoniker": "C:\\Users\\WilsonJavierEstradaZ\\Documents\\cw\\cargarfilesapiApp\\cargarfilesapi\\Controllers\\ImagesController.cs",
+              "RelativeDocumentMoniker": "cargarfilesapi\\Controllers\\ImagesController.cs",
+              "ToolTip": "C:\\Users\\WilsonJavierEstradaZ\\Documents\\cw\\cargarfilesapiApp\\cargarfilesapi\\Controllers\\ImagesController.cs",
+              "RelativeToolTip": "cargarfilesapi\\Controllers\\ImagesController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwEEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-08-04T19:05:23.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProducsController.cs",
+              "DocumentMoniker": "C:\\Users\\WilsonJavierEstradaZ\\Documents\\cw\\cargarfilesapiApp\\cargarfilesapi\\Controllers\\ProducsController.cs",
+              "RelativeDocumentMoniker": "cargarfilesapi\\Controllers\\ProducsController.cs",
+              "ToolTip": "C:\\Users\\WilsonJavierEstradaZ\\Documents\\cw\\cargarfilesapiApp\\cargarfilesapi\\Controllers\\ProducsController.cs",
+              "RelativeToolTip": "cargarfilesapi\\Controllers\\ProducsController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-07-24T01:53:35.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\WilsonJavierEstradaZ\\Documents\\cw\\cargarfilesapiApp\\cargarfilesapi\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "cargarfilesapi\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\WilsonJavierEstradaZ\\Documents\\cw\\cargarfilesapiApp\\cargarfilesapi\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "cargarfilesapi\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAMwB8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-07-23T23:09:08.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\WilsonJavierEstradaZ\\Documents\\cw\\cargarfilesapiApp\\cargarfilesapi\\Data\\DataContext.cs",
+              "RelativeDocumentMoniker": "cargarfilesapi\\Data\\DataContext.cs",
+              "ToolTip": "C:\\Users\\WilsonJavierEstradaZ\\Documents\\cw\\cargarfilesapiApp\\cargarfilesapi\\Data\\DataContext.cs",
+              "RelativeToolTip": "cargarfilesapi\\Data\\DataContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-07-23T20:52:12.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\Users\\WilsonJavierEstradaZ\\Documents\\cw\\cargarfilesapiApp\\cargarfilesapi\\Models\\Products.cs",
+              "RelativeDocumentMoniker": "cargarfilesapi\\Models\\Products.cs",
+              "ToolTip": "C:\\Users\\WilsonJavierEstradaZ\\Documents\\cw\\cargarfilesapiApp\\cargarfilesapi\\Models\\Products.cs",
+              "RelativeToolTip": "cargarfilesapi\\Models\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-07-19T19:45:18.908Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

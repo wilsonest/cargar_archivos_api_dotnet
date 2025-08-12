@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.3.32901.215
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cargarfilesapi", "cargarfilesapi\cargarfilesapi.csproj", "{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94B81AD7-ACAB-4DCF-8CA4-1C6372604E2E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EE15349D-F6B4-489B-936A-A5EDB12BEB66}
+	EndGlobalSection
+EndGlobal
